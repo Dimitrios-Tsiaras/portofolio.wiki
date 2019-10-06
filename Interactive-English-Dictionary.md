@@ -1,0 +1,1 @@
+This is a Command-line-based Interactive English Dictionary where you insert a word and you get back the definition of the word.
